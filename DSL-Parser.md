@@ -30,4 +30,6 @@ A: Open-100<br /><br />
 6.	Wenn die Reihenfolge von Antworten und Fragen nicht angehalten wird: „Wrong order!“  
 7.	Wenn die Deklaration der Zeile mit den Antwortmöglichkeiten fällt: „Question is not defined!“<br /><br />
 
-Die bearbeitete Text-Datei wird in XML-Format überführt. Sie enthält alle Informationen über den Fragebogen, anschließend die Zeilennummerierung für die spätere Generierung der Fehlermeldungen. So wird es möglich sein, fehlerhafte Zeilen zu markieren.
+Die bearbeitete Text-Datei wird in XML-Format überführt. Sie enthält alle Informationen über den Fragebogen, anschließend die Zeilennummerierung für die spätere Generierung der Fehlermeldungen. So wird es möglich sein, fehlerhafte Zeilen zu markieren.<br /><br />
+
+Die Informationen können aus der XML-Datei ausgelesen und in die Datenbank geschrieben werden.
