@@ -21,9 +21,9 @@ In diesen Dateien ist der Code für die Header der einzelnen HTML-Seiten. Unter 
 
 Im ViewController wurden durch “model.addAttribute("oGradeSemOne", overallGradeSemOne);” eine Variable erstellt, auf die im Javascript bzw. für GoogleCharts wie folgt zugegriffen wird:
 
-> `/*<![CDATA[*/  `
-> `var oGradeSemOneValue =    	 /*[[${oGradeSemOne}]]*/ '0.0';  `
-> `...  `
+> `/*<![CDATA[*/`  
+> `var oGradeSemOneValue =    	 /*[[${oGradeSemOne}]]*/ '0.0';`  
+> `...`  
 > `/*]]>*/`
 
 
